@@ -201,6 +201,7 @@
   .bg-candido { background: linear-gradient(135deg, #f26522, #009245); }
   .bg-bera { background: linear-gradient(135deg, #111111, #d32f2f); }
   .bg-terraza { background: linear-gradient(135deg, #c56a2b, #0a0a0a); }
+  .bg-boda { background: linear-gradient(135deg, #7b1c2b, #b88e48); }
 
   .proyecto-info { padding: 25px; flex: 1; display: flex; flex-direction: column; }
   .proyecto-info h3 { font-size: 22px; font-weight: 800; margin-bottom: 5px; }
@@ -219,6 +220,21 @@
   .link-proyecto:hover { color: var(--acento); }
   .link-proyecto::after { content: "→"; margin-left: 8px; transition: transform 0.2s; }
   .link-proyecto:hover::after { transform: translateX(5px); }
+
+  /* ==================== NUEVO APARTADO: EXPERIENCIAS INTERACTIVAS ==================== */
+  .experiencias {
+    padding: 0 0 100px;
+  }
+
+  .grid-experiencias {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 25px;
+  }
+  @media(min-width: 768px) {
+    .grid-experiencias { grid-template-columns: 1fr 1fr; }
+  }
 
   /* ==================== SECCIÓN: BENEFICIOS (ICONOS SVG) ==================== */
   .beneficios { 
@@ -405,6 +421,29 @@
     </div>
   </section>
 
+  <!-- NUEVO APARTADO: EXPERIENCIAS INTERACTIVAS -->
+  <section id="experiencias" class="experiencias">
+    <div class="contenedor">
+      <div class="titulo-seccion reveal">
+        <h2>Experiencias Interactivas</h2>
+        <p>Formatos digitales a medida para eventos especiales y presentaciones dinámicas.</p>
+      </div>
+
+      <div class="grid-experiencias">
+        <!-- INVITACIÓN DE BODA -->
+        <a href="https://ejemplo-1-boda.pages.dev/" target="_blank" class="card-proyecto reveal">
+          <div class="proyecto-img bg-boda">💍</div>
+          <div class="proyecto-info">
+            <span class="tipo">Invitación Digital / Eventos</span>
+            <h3>Boda Gabriella & Zachary</h3>
+            <p>Invitación web interactiva con sello animado, cuenta regresiva en tiempo real, itinerario animado, guía de vestimenta y confirmación directa por WhatsApp.</p>
+            <span class="link-proyecto">Ver invitación</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- SECCIÓN: BENEFICIOS (CON ICONOS SVG) -->
   <section class="beneficios">
     <div class="contenedor">
@@ -501,3 +540,4 @@
 
 </body>
 </html>
+

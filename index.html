@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,540 +7,827 @@
 <title>Ojeda Web Studio | Desarrollo Web</title>
 <meta name="description" content="Ojeda Web Studio - Creamos páginas web modernas, rápidas y automatizadas para hacer crecer tu negocio.">
 
-<!-- ================= OPEN GRAPH (VISTA PREVIA EN WHATSAPP) ================= -->
+<!-- OPEN GRAPH -->
 <meta property="og:title" content="Ojeda Web Studio 💻 | Desarrollo Web Profesional">
 <meta property="og:description" content="Diseño y desarrollo páginas web modernas, rápidas y automatizadas para tu negocio.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=630&q=80">
 <meta property="og:url" content="https://ojeda-web-studio.pages.dev/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<!-- ========================================================================= -->
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
 
 <style>
-  :root {
-    --bg: #0f172a;
-    --card-bg: #1e293b;
-    --texto: #f8fafc;
-    --texto-gris: #94a3b8;
-    --acento: #3b82f6; /* Azul brillante */
-    --acento-hover: #2563eb;
-    --borde: #334155;
-  }
+:root {
+  --bg: #0f172a;
+  --card-bg: #1e293b;
+  --texto: #f8fafc;
+  --texto-gris: #94a3b8;
+  --acento: #3b82f6;
+  --acento-hover: #2563eb;
+  --borde: #334155;
+}
 
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: 'Inter', sans-serif;
-    background-color: var(--bg);
-    color: var(--texto);
-    line-height: 1.6;
-    overflow-x: hidden;
-  }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-  .contenedor { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+html {
+  scroll-behavior: smooth;
+}
 
-  /* HERO */
-  .hero {
-    min-height: 90vh; 
-    display: flex;
-    align-items: center; 
-    justify-content: center;
-    text-align: center;
-    padding: 120px 20px 60px; 
-    position: relative;
-    background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.1), transparent 50%);
-  }
-  .hero-content { max-width: 800px; z-index: 2; }
-  
-  .hero-badge {
-    display: inline-block;
-    background: rgba(59, 130, 246, 0.1);
-    color: var(--acento);
-    padding: 8px 16px;
-    border-radius: 50px;
-    font-size: 14px;
-    font-weight: 600;
-    margin-bottom: 20px;
-    border: 1px solid rgba(59, 130, 246, 0.2);
-  }
-  
-  .hero h1 {
-    font-size: clamp(32px, 5vw, 48px); 
-    font-weight: 800;
-    line-height: 1.1;
-    margin-bottom: 20px;
-    letter-spacing: -1px;
-  }
-  .hero h1 span { color: var(--acento); }
-  
-  .hero p {
-    font-size: 16px;
-    color: var(--texto-gris);
-    margin-bottom: 40px;
-    max-width: 600px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-  
-  .hero-botones { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
-  
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 14px 28px;
-    border-radius: 8px;
-    font-weight: 600;
-    font-size: 16px;
-    text-decoration: none;
-    transition: all 0.3s;
-    cursor: pointer;
-  }
-  .btn-primario {
-    background: var(--acento);
-    color: white;
-    box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
-  }
-  .btn-primario:hover { background: var(--acento-hover); transform: translateY(-2px); }
-  
-  .btn-secundario {
-    background: transparent;
-    color: var(--texto);
-    border: 1px solid var(--borde);
-  }
-  .btn-secundario:hover { background: var(--card-bg); border-color: var(--texto-gris); }
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg);
+  color: var(--texto);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
 
-  /* PROYECTOS */
-  .proyectos { padding: 100px 0; }
-  .titulo-seccion { margin-bottom: 30px; }
-  .titulo-seccion h2 { font-size: 32px; font-weight: 800; margin-bottom: 10px; }
-  .titulo-seccion p { color: var(--texto-gris); font-size: 16px; }
-  
-  /* AVISO LEGAL DE DEMO */
-  .aviso-demo {
-    background: rgba(255, 255, 255, 0.03);
-    border-left: 3px solid var(--acento);
-    padding: 15px 20px;
-    border-radius: 0 8px 8px 0;
-    margin-bottom: 50px;
-    font-size: 13px;
-    color: #94a3b8;
-    font-style: italic;
-    line-height: 1.5;
-  }
+.contenedor {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
 
+/* HERO */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 120px 20px 60px;
+  position: relative;
+  background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.1), transparent 50%);
+}
+
+.hero-content {
+  max-width: 800px;
+  z-index: 2;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--acento);
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.hero h1 span {
+  color: var(--acento);
+}
+
+.hero p {
+  font-size: 16px;
+  color: var(--texto-gris);
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-botones {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.btn-primario {
+  background: var(--acento);
+  color: white;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+
+.btn-primario:hover {
+  background: var(--acento-hover);
+  transform: translateY(-2px);
+}
+
+.btn-secundario {
+  background: transparent;
+  color: var(--texto);
+  border: 1px solid var(--borde);
+}
+
+.btn-secundario:hover {
+  background: var(--card-bg);
+  border-color: var(--texto-gris);
+}
+
+/* PROYECTOS */
+.proyectos {
+  padding: 100px 0;
+}
+
+.titulo-seccion {
+  margin-bottom: 30px;
+}
+
+.titulo-seccion h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.titulo-seccion p {
+  color: var(--texto-gris);
+  font-size: 16px;
+}
+
+/* AVISO LEGAL DE DEMO */
+.aviso-demo {
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid var(--acento);
+  padding: 15px 20px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 50px;
+  font-size: 13px;
+  color: #94a3b8;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.grid-proyectos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+@media(min-width: 768px) {
   .grid-proyectos {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 30px;
+    grid-template-columns: 1fr 1fr;
   }
-  @media(min-width: 768px) {
-    .grid-proyectos { grid-template-columns: 1fr 1fr; }
-  }
+}
 
-  .card-proyecto {
-    background: var(--card-bg);
-    border: 1px solid var(--borde);
-    border-radius: 16px;
-    overflow: hidden;
-    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-    display: flex;
-    flex-direction: column;
-    text-decoration: none; 
-    color: inherit; 
-  }
-  .card-proyecto:hover {
-    transform: translateY(-8px);
-    border-color: var(--acento);
-    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
-  }
+.card-proyecto {
+  background: var(--card-bg);
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+}
 
-  .proyecto-img {
-    height: 220px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 80px;
-    position: relative;
-    overflow: hidden;
-  }
-  
-  .proyecto-img img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: top;
-    transition: transform 0.5s;
-  }
-  .card-proyecto:hover .proyecto-img img {
-    transform: scale(1.05);
-  }
+.card-proyecto:hover {
+  transform: translateY(-8px);
+  border-color: var(--acento);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
 
-  .proyecto-img::after {
-    content: "Ver Demo";
-    position: absolute;
-    background: rgba(0,0,0,0.7);
-    color: white;
-    padding: 6px 14px;
-    border-radius: 20px;
-    font-size: 13px;
-    font-weight: 600;
-    opacity: 0;
-    transition: opacity 0.3s;
-    backdrop-filter: blur(4px);
-    z-index: 2;
-  }
-  .card-proyecto:hover .proyecto-img::after { opacity: 1; }
+.proyecto-img {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+  position: relative;
+  overflow: hidden;
+}
 
-  /* FONDOS DE PROYECTOS */
-  .bg-helado { background: linear-gradient(135deg, #00a8ff, #0077cc); }
-  .bg-hotel { background: linear-gradient(135deg, #8a151b, #002a5c); }
-  .bg-candido { background: linear-gradient(135deg, #f26522, #009245); }
-  .bg-bera { background: linear-gradient(135deg, #111111, #d32f2f); }
-  .bg-terraza { background: linear-gradient(135deg, #c56a2b, #0a0a0a); }
-  .bg-boda { background: linear-gradient(135deg, #7b1c2b, #b88e48); }
+.proyecto-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.5s;
+}
 
-  .proyecto-info { padding: 25px; flex: 1; display: flex; flex-direction: column; }
-  .proyecto-info h3 { font-size: 22px; font-weight: 800; margin-bottom: 5px; }
-  .proyecto-info .tipo { font-size: 13px; color: var(--acento); font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; display: block; }
-  .proyecto-info p { color: var(--texto-gris); font-size: 15px; margin-bottom: 25px; flex: 1; }
-  
-  .link-proyecto {
-    display: inline-flex;
-    align-items: center;
-    color: var(--texto);
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
-    transition: color 0.2s;
-  }
-  .link-proyecto:hover { color: var(--acento); }
-  .link-proyecto::after { content: "→"; margin-left: 8px; transition: transform 0.2s; }
-  .link-proyecto:hover::after { transform: translateX(5px); }
+.card-proyecto:hover .proyecto-img img {
+  transform: scale(1.05);
+}
 
-  /* ==================== NUEVO APARTADO: EXPERIENCIAS INTERACTIVAS ==================== */
-  .experiencias {
-    padding: 0 0 100px;
-  }
+.proyecto-img::after {
+  content: "Ver Demo";
+  position: absolute;
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.3s;
+  backdrop-filter: blur(4px);
+  z-index: 2;
+}
 
+.card-proyecto:hover .proyecto-img::after {
+  opacity: 1;
+}
+
+/* FONDOS DE PROYECTOS */
+.bg-helado {
+  background: linear-gradient(135deg, #00a8ff, #0077cc);
+}
+
+.bg-hotel {
+  background: linear-gradient(135deg, #8a151b, #002a5c);
+}
+
+.bg-candido {
+  background: linear-gradient(135deg, #f26522, #009245);
+}
+
+.bg-bera {
+  background: linear-gradient(135deg, #111111, #d32f2f);
+}
+
+.bg-terraza {
+  background: linear-gradient(135deg, #c56a2b, #0a0a0a);
+}
+
+.bg-boda {
+  background: linear-gradient(135deg, #7b1c2b, #b88e48);
+}
+
+/* NUEVO FONDO: QUINCE AÑOS */
+.bg-quince {
+  background: linear-gradient(135deg, #d77ba8, #8b4b83);
+}
+
+.proyecto-info {
+  padding: 25px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.proyecto-info h3 {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.proyecto-info .tipo {
+  font-size: 13px;
+  color: var(--acento);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.proyecto-info p {
+  color: var(--texto-gris);
+  font-size: 15px;
+  margin-bottom: 25px;
+  flex: 1;
+}
+
+.link-proyecto {
+  display: inline-flex;
+  align-items: center;
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.link-proyecto:hover {
+  color: var(--acento);
+}
+
+.link-proyecto::after {
+  content: "→";
+  margin-left: 8px;
+  transition: transform 0.2s;
+}
+
+.link-proyecto:hover::after {
+  transform: translateX(5px);
+}
+
+/* EXPERIENCIAS INTERACTIVAS */
+.experiencias {
+  padding: 0 0 100px;
+}
+
+.grid-experiencias {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  margin-top: 25px;
+}
+
+@media(min-width: 768px) {
   .grid-experiencias {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 30px;
-    margin-top: 25px;
+    grid-template-columns: 1fr 1fr;
   }
-  @media(min-width: 768px) {
-    .grid-experiencias { grid-template-columns: 1fr 1fr; }
+}
+
+/* BENEFICIOS */
+.beneficios {
+  padding: 100px 0;
+  background-color: #0b1120;
+  border-top: 1px solid var(--borde);
+  border-bottom: 1px solid var(--borde);
+}
+
+.grid-beneficios {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 50px;
+}
+
+@media(min-width: 768px) {
+  .grid-beneficios {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+.card-beneficio {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid var(--borde);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-beneficio:hover {
+  transform: translateY(-5px);
+  border-color: var(--acento);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 767px) {
+  .beneficios {
+    padding: 60px 0;
   }
 
-  /* ==================== SECCIÓN: BENEFICIOS (ICONOS SVG) ==================== */
-  .beneficios { 
-    padding: 100px 0; 
-    background-color: #0b1120; 
-    border-top: 1px solid var(--borde); 
-    border-bottom: 1px solid var(--borde);
-  }
-  
   .grid-beneficios {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-    margin-top: 50px;
-  }
-  @media(min-width: 768px) {
-    .grid-beneficios { grid-template-columns: 1fr 1fr; gap: 30px; }
+    gap: 15px;
+    margin-top: 30px;
   }
 
   .card-beneficio {
-    background: var(--card-bg);
-    padding: 30px;
-    border-radius: 16px;
-    border: 1px solid var(--borde);
-    transition: all 0.3s ease;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .card-beneficio:hover {
-    transform: translateY(-5px);
-    border-color: var(--acento);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
-  }
-
-  @media (max-width: 767px) {
-    .beneficios { padding: 60px 0; }
-    .grid-beneficios { gap: 15px; margin-top: 30px; }
-    .card-beneficio { padding: 20px; flex-direction: row; align-items: flex-start; gap: 15px; }
-    
-    .icono-beneficio {
-      width: 45px; height: 45px; /* Tamaño fijo para móvil */
-      margin-bottom: 0;
-      flex-shrink: 0;
-    }
-    
-    .icono-beneficio svg { width: 24px; height: 24px; }
-
-    .card-beneficio h3 { font-size: 16px; margin-bottom: 4px; }
-    .card-beneficio p { font-size: 13px; }
-    .titulo-seccion h2 { font-size: 26px; }
-    .titulo-seccion p { font-size: 14px; }
+    padding: 20px;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
   }
 
   .icono-beneficio {
-    width: 60px; 
-    height: 60px;
-    margin-bottom: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: rgba(59, 130, 246, 0.1);
-    border-radius: 12px;
-    color: var(--acento);
+    width: 45px;
+    height: 45px;
+    margin-bottom: 0;
+    flex-shrink: 0;
   }
 
-  .icono-beneficio svg { width: 32px; height: 32px; stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
-
-  .card-beneficio h3 { font-size: 20px; font-weight: 800; margin-bottom: 10px; color: var(--texto); }
-  .card-beneficio p { color: var(--texto-gris); font-size: 15px; line-height: 1.6; }
-
-  /* FOOTER / CONTACTO */
-  .contacto { padding: 80px 0; text-align: center; background: var(--bg); }
-  .contacto h2 { font-size: 36px; font-weight: 800; margin-bottom: 20px; }
-  .contacto p { color: var(--texto-gris); margin-bottom: 40px; max-width: 500px; margin-left: auto; margin-right: auto; }
-  
-  .footer-social { display: flex; justify-content: center; gap: 25px; margin-bottom: 40px; }
-  .footer-social a { color: var(--texto-gris); text-decoration: none; transition: color 0.3s, transform 0.3s; display: inline-block; }
-  .footer-social a:hover { color: var(--acento); transform: translateY(-3px); }
-  .footer-social svg { width: 32px; height: 32px; fill: currentColor; }
-
-  .footer-copy { font-size: 13px; color: #64748b; padding-top: 20px; border-top: 1px solid var(--borde); }
-
-  /* ANIMACIONES SCROLL */
-  .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
-  .reveal.active { opacity: 1; transform: translateY(0); }
-
-  /* ==================== OCULTAR BADGE NETLIFY ==================== */
-  iframe[src*="netlify"], iframe[title*="Netlify"], .netlify-badge,
-  div[id*="netlify"], a[href*="netlify.com"][target="_blank"],
-  div[style*="position: fixed"][style*="bottom: 0px"][style*="right: 0px"],
-  div[style*="position:fixed"][style*="bottom:0px"][style*="right:0px"] {
-    display: none !important; visibility: hidden !important; opacity: 0 !important;
-    pointer-events: none !important; width: 0 !important; height: 0 !important; z-index: -9999 !important;
+  .icono-beneficio svg {
+    width: 24px;
+    height: 24px;
   }
+
+  .card-beneficio h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+
+  .card-beneficio p {
+    font-size: 13px;
+  }
+
+  .titulo-seccion h2 {
+    font-size: 26px;
+  }
+
+  .titulo-seccion p {
+    font-size: 14px;
+  }
+}
+
+.icono-beneficio {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 12px;
+  color: var(--acento);
+}
+
+.icono-beneficio svg {
+  width: 32px;
+  height: 32px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.card-beneficio h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: var(--texto);
+}
+
+.card-beneficio p {
+  color: var(--texto-gris);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* FOOTER / CONTACTO */
+.contacto {
+  padding: 80px 0;
+  text-align: center;
+  background: var(--bg);
+}
+
+.contacto h2 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.contacto p {
+  color: var(--texto-gris);
+  margin-bottom: 40px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.footer-social a {
+  color: var(--texto-gris);
+  text-decoration: none;
+  transition: color 0.3s, transform 0.3s;
+  display: inline-block;
+}
+
+.footer-social a:hover {
+  color: var(--acento);
+  transform: translateY(-3px);
+}
+
+.footer-social svg {
+  width: 32px;
+  height: 32px;
+  fill: currentColor;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #64748b;
+  padding-top: 20px;
+  border-top: 1px solid var(--borde);
+}
+
+/* ANIMACIONES SCROLL */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* OCULTAR BADGE NETLIFY */
+iframe[src*="netlify"],
+iframe[title*="Netlify"],
+.netlify-badge,
+div[id*="netlify"],
+a[href*="netlify.com"][target="_blank"],
+div[style*="position: fixed"][style*="bottom: 0px"][style*="right: 0px"],
+div[style*="position:fixed"][style*="bottom:0px"][style*="right:0px"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  z-index: -9999 !important;
+}
 </style>
 </head>
+
 <body>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-content reveal">
-      <div class="hero-badge">Disponible para nuevos proyectos</div>
-      <h1>Bienvenido a <span>Ojeda Web Studio</span>.<br>Creamos experiencias digitales.</h1>
-      <p>Diseñamos y desarrollamos páginas web modernas, rápidas y automatizadas. Ayudamos a los negocios a vender más y ahorrar tiempo en su día a día.</p>
-      <div class="hero-botones">
-        <a href="#proyectos" class="btn btn-primario">Ver nuestros proyectos</a>
-        <a href="https://wa.me/584129219389" target="_blank" class="btn btn-secundario">Contactar por WhatsApp</a>
-      </div>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content reveal">
+    <div class="hero-badge">Disponible para nuevos proyectos</div>
+
+    <h1>
+      Bienvenido a <span>Ojeda Web Studio</span>.<br>
+      Creamos experiencias digitales.
+    </h1>
+
+    <p>
+      Diseñamos y desarrollamos páginas web modernas, rápidas y automatizadas.
+      Ayudamos a los negocios a vender más y ahorrar tiempo en su día a día.
+    </p>
+
+    <div class="hero-botones">
+      <a href="#proyectos" class="btn btn-primario">Ver nuestros proyectos</a>
+      <a href="https://wa.me/584129219389" target="_blank" rel="noopener noreferrer" class="btn btn-secundario">Contactar por WhatsApp</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- PROYECTOS -->
-  <section id="proyectos" class="proyectos">
-    <div class="contenedor">
-      <div class="titulo-seccion reveal">
-        <h2>Nuestros Trabajos</h2>
-        <p>Una selección de plataformas diseñadas para resolver problemas reales de negocios.</p>
-      </div>
+<!-- PROYECTOS -->
+<section id="proyectos" class="proyectos">
+  <div class="contenedor">
 
-      <!-- AVISO LEGAL -->
-      <div class="aviso-demo reveal">
-        <strong>Nota:</strong> Los siguientes proyectos son demostraciones (demos) de diseño y desarrollo web creadas como propuestas conceptuales. Estas páginas no han sido vendidas y se presentan únicamente con fines ilustrativos para demostrar nuestra capacidad técnica y de resolución de problemas.
-      </div>
-
-      <div class="grid-proyectos">
-        
-        <!-- 1. MOTOS BERA -->
-        <a href="https://motos-bera-demo.pages.dev/" target="_blank" class="card-proyecto reveal">
-          <div class="proyecto-img bg-bera">🏍️</div>
-          <div class="proyecto-info">
-            <span class="tipo">Cotizador / Automotriz</span>
-            <h3>Motos BERA</h3>
-            <p>Concesionario digital. Los clientes pueden ver especificaciones, elegir color y generar una orden de compra automática.</p>
-            <span class="link-proyecto">Explorar proyecto</span>
-          </div>
-        </a>
-
-        <!-- 2. TERRAZA OJEDA SUITE -->
-        <a href="https://terraza-ojeda-suite.pages.dev/" target="_blank" class="card-proyecto reveal">
-          <div class="proyecto-img bg-terraza">🍹</div>
-          <div class="proyecto-info">
-            <span class="tipo">Menú & Reservas / Restaurante</span>
-            <h3>Terraza Ojeda Suite</h3>
-            <p>Diseño oscuro premium para Bar & Grill. Menú interactivo por categorías (sin recargar), carrusel de ambiente y sistema de reservas por WhatsApp.</p>
-            <span class="link-proyecto">Explorar proyecto</span>
-          </div>
-        </a>
-
-        <!-- 3. PAPÁ HELADO -->
-        <a href="https://papa-helad-demo.netlify.app" target="_blank" class="card-proyecto reveal">
-          <div class="proyecto-img bg-helado">🍦</div>
-          <div class="proyecto-info">
-            <span class="tipo">E-commerce / Heladería</span>
-            <h3>Papá Helado</h3>
-            <p>Catálogo interactivo con carrito de compras automatizado. Los pedidos se envían estructurados directamente al WhatsApp del negocio.</p>
-            <span class="link-proyecto">Explorar proyecto</span>
-          </div>
-        </a>
-
-        <!-- 4. HOTEL AMÉRICA -->
-        <a href="https://hotel-america-demo.netlify.app" target="_blank" class="card-proyecto reveal">
-          <div class="proyecto-img bg-hotel">🏨</div>
-          <div class="proyecto-info">
-            <span class="tipo">Reservas / Hotelería</span>
-            <h3>Hotel América</h3>
-            <p>Plataforma premium con galería de fotos, sistema de reservas inteligente y diseño adaptado para transmitir lujo y confianza.</p>
-            <span class="link-proyecto">Explorar proyecto</span>
-          </div>
-        </a>
-
-        <!-- 5. DE CÁNDIDO -->
-        <a href="https://de-candido-demo.netlify.app" target="_blank" class="card-proyecto reveal">
-          <div class="proyecto-img bg-candido">🛒</div>
-          <div class="proyecto-info">
-            <span class="tipo">Catálogo / Supermercado</span>
-            <h3>De Cándido</h3>
-            <p>Sitio web con acordeón de sedes, recetario interactivo con buscador en tiempo real y sección de consejos para el hogar.</p>
-            <span class="link-proyecto">Explorar proyecto</span>
-          </div>
-        </a>
-
-      </div>
+    <div class="titulo-seccion reveal">
+      <h2>Nuestros Trabajos</h2>
+      <p>Una selección de plataformas diseñadas para resolver problemas reales de negocios.</p>
     </div>
-  </section>
 
-  <!-- NUEVO APARTADO: EXPERIENCIAS INTERACTIVAS -->
-  <section id="experiencias" class="experiencias">
-    <div class="contenedor">
-      <div class="titulo-seccion reveal">
-        <h2>Experiencias Interactivas</h2>
-        <p>Formatos digitales a medida para eventos especiales y presentaciones dinámicas.</p>
-      </div>
-
-      <div class="grid-experiencias">
-        <!-- INVITACIÓN DE BODA -->
-        <a href="https://ejemplo-1-boda.pages.dev/" target="_blank" class="card-proyecto reveal">
-          <div class="proyecto-img bg-boda">💍</div>
-          <div class="proyecto-info">
-            <span class="tipo">Invitación Digital / Eventos</span>
-            <h3>Boda Gabriella & Zachary</h3>
-            <p>Invitación web interactiva con sello animado, cuenta regresiva en tiempo real, itinerario animado, guía de vestimenta y confirmación directa por WhatsApp.</p>
-            <span class="link-proyecto">Ver invitación</span>
-          </div>
-        </a>
-      </div>
+    <div class="aviso-demo reveal">
+      <strong>Nota:</strong> Los siguientes proyectos son demostraciones (demos) de diseño y desarrollo web creadas como propuestas conceptuales. Estas páginas no han sido vendidas y se presentan únicamente con fines ilustrativos para demostrar nuestra capacidad técnica y de resolución de problemas.
     </div>
-  </section>
 
-  <!-- SECCIÓN: BENEFICIOS (CON ICONOS SVG) -->
-  <section class="beneficios">
-    <div class="contenedor">
-      <div class="titulo-seccion reveal" style="text-align: center;">
-        <h2>Lleva tu negocio al siguiente nivel</h2>
-        <p>Descubre por qué una página web profesional es la mejor inversión para hacer crecer tu marca.</p>
-      </div>
+    <div class="grid-proyectos">
 
-      <div class="grid-beneficios">
-        
-        <!-- Beneficio 1: Maletín -->
-        <div class="card-beneficio reveal">
-          <div class="icono-beneficio">
-            <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-          </div>
-          <div>
-            <h3>Imagen Profesional</h3>
-            <p>Tener un enlace a tu propia página web en tu Instagram o WhatsApp proyecta confianza y seriedad. Te diferencia de inmediato de la competencia.</p>
-          </div>
+      <!-- 1. MOTOS BERA -->
+      <a href="https://motos-bera-demo.pages.dev/" target="_blank" rel="noopener noreferrer" class="card-proyecto reveal">
+        <div class="proyecto-img bg-bera">🏍️</div>
+        <div class="proyecto-info">
+          <span class="tipo">Cotizador / Automotriz</span>
+          <h3>Motos BERA</h3>
+          <p>Concesionario digital. Los clientes pueden ver especificaciones, elegir color y generar una orden de compra automática.</p>
+          <span class="link-proyecto">Explorar proyecto</span>
         </div>
+      </a>
 
-        <!-- Beneficio 2: Engranaje -->
-        <div class="card-beneficio reveal">
-          <div class="icono-beneficio">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-          </div>
-          <div>
-            <h3>Pedidos Automatizados</h3>
-            <p>Se acabaron los audios, las fotos borrosas y las listas escritas a mano. Tus clientes arman su carrito y a ti te llega un pedido perfecto y estructurado al WhatsApp.</p>
-          </div>
+      <!-- 2. TERRAZA OJEDA SUITE -->
+      <a href="https://terraza-ojeda-suite.pages.dev/" target="_blank" rel="noopener noreferrer" class="card-proyecto reveal">
+        <div class="proyecto-img bg-terraza">🍹</div>
+        <div class="proyecto-info">
+          <span class="tipo">Menú & Reservas / Restaurante</span>
+          <h3>Terraza Ojeda Suite</h3>
+          <p>Diseño oscuro premium para Bar & Grill. Menú interactivo por categorías (sin recargar), carrusel de ambiente y sistema de reservas por WhatsApp.</p>
+          <span class="link-proyecto">Explorar proyecto</span>
         </div>
+      </a>
 
-        <!-- Beneficio 3: Reloj -->
-        <div class="card-beneficio reveal">
-          <div class="icono-beneficio">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          </div>
-          <div>
-            <h3>Ventas 24/7</h3>
-            <p>Tu negocio nunca duerme. A cualquier hora de la madrugada, un cliente puede ver tu menú, tus productos y realizar un pedido sin que tú tengas que estar despierto.</p>
-          </div>
+      <!-- 3. PAPÁ HELADO -->
+      <a href="https://papa-helad-demo.netlify.app" target="_blank" rel="noopener noreferrer" class="card-proyecto reveal">
+        <div class="proyecto-img bg-helado">🍦</div>
+        <div class="proyecto-info">
+          <span class="tipo">E-commerce / Heladería</span>
+          <h3>Papá Helado</h3>
+          <p>Catálogo interactivo con carrito de compras automatizado. Los pedidos se envían estructurados directamente al WhatsApp del negocio.</p>
+          <span class="link-proyecto">Explorar proyecto</span>
         </div>
+      </a>
 
-        <!-- Beneficio 4: Mapa -->
-        <div class="card-beneficio reveal">
-          <div class="icono-beneficio">
-            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-          </div>
-          <div>
-            <h3>Todo Centralizado</h3>
-            <p>Olvídate de los Linktrees o PDFs pesados. Tu menú, precios, ubicaciones y métodos de pago viven en un solo lugar rápido, bonito y fácil de usar.</p>
-          </div>
+      <!-- 4. HOTEL AMÉRICA -->
+      <a href="https://hotel-america-demo.netlify.app" target="_blank" rel="noopener noreferrer" class="card-proyecto reveal">
+        <div class="proyecto-img bg-hotel">🏨</div>
+        <div class="proyecto-info">
+          <span class="tipo">Reservas / Hotelería</span>
+          <h3>Hotel América</h3>
+          <p>Plataforma premium con galería de fotos, sistema de reservas inteligente y diseño adaptado para transmitir lujo y confianza.</p>
+          <span class="link-proyecto">Explorar proyecto</span>
         </div>
+      </a>
 
-      </div>
+      <!-- 5. DE CÁNDIDO -->
+      <a href="https://de-candido-demo.netlify.app" target="_blank" rel="noopener noreferrer" class="card-proyecto reveal">
+        <div class="proyecto-img bg-candido">🛒</div>
+        <div class="proyecto-info">
+          <span class="tipo">Catálogo / Supermercado</span>
+          <h3>De Cándido</h3>
+          <p>Sitio web con acordeón de sedes, recetario interactivo con buscador en tiempo real y sección de consejos para el hogar.</p>
+          <span class="link-proyecto">Explorar proyecto</span>
+        </div>
+      </a>
+
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- CONTACTO / FOOTER -->
-  <footer class="contacto">
-    <div class="contenedor reveal">
-      <h2>¿Trabajamos juntos?</h2>
-      <p>Si tienes un negocio y quieres llevar tu presencia digital al siguiente nivel, hablemos.</p>
-      
-      <div class="footer-social">
-        <a href="https://wa.me/584129219389" target="_blank" aria-label="WhatsApp">
-          <!-- Icono SVG de WhatsApp (Oficial) -->
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+<!-- EXPERIENCIAS INTERACTIVAS -->
+<section id="experiencias" class="experiencias">
+  <div class="contenedor">
+
+    <div class="titulo-seccion reveal">
+      <h2>Experiencias Interactivas</h2>
+      <p>Formatos digitales a medida para eventos especiales y presentaciones dinámicas.</p>
+    </div>
+
+    <div class="grid-experiencias">
+
+      <!-- INVITACIÓN DE BODA -->
+      <a href="https://invitaci-n-de-boda.pages.dev/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="card-proyecto reveal">
+
+        <div class="proyecto-img bg-boda">💍</div>
+
+        <div class="proyecto-info">
+          <span class="tipo">Invitación Digital / Bodas</span>
+          <h3>Invitación de Boda</h3>
+          <p>
+            Invitación web interactiva diseñada para celebrar un día especial,
+            con una experiencia digital elegante y personalizada para los invitados.
+          </p>
+          <span class="link-proyecto">Ver invitación</span>
+        </div>
+      </a>
+
+      <!-- INVITACIÓN DE QUINCE AÑOS -->
+      <a href="https://15-a-os.pages.dev/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="card-proyecto reveal">
+
+        <div class="proyecto-img bg-quince">👑</div>
+
+        <div class="proyecto-info">
+          <span class="tipo">Invitación Digital / Quince Años</span>
+          <h3>Invitación de Quince Años</h3>
+          <p>
+            Invitación web interactiva para celebrar una fecha inolvidable,
+            con una presentación digital personalizada para los invitados.
+          </p>
+          <span class="link-proyecto">Ver invitación</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section class="beneficios">
+  <div class="contenedor">
+
+    <div class="titulo-seccion reveal" style="text-align: center;">
+      <h2>Lleva tu negocio al siguiente nivel</h2>
+      <p>Descubre por qué una página web profesional es la mejor inversión para hacer crecer tu marca.</p>
+    </div>
+
+    <div class="grid-beneficios">
+
+      <!-- BENEFICIO 1 -->
+      <div class="card-beneficio reveal">
+        <div class="icono-beneficio">
+          <svg viewBox="0 0 24 24">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
           </svg>
-        </a>
+        </div>
+        <div>
+          <h3>Imagen Profesional</h3>
+          <p>Tener un enlace a tu propia página web en tu Instagram o WhatsApp proyecta confianza y seriedad. Te diferencia de inmediato de la competencia.</p>
+        </div>
       </div>
-      
-      <div class="footer-copy">
-        © 2026 Ojeda Web Studio. Diseño y Desarrollo Web.
+
+      <!-- BENEFICIO 2 -->
+      <div class="card-beneficio reveal">
+        <div class="icono-beneficio">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a2 2 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a2 2 0 0 0-1.51 1z"></path>
+          </svg>
+        </div>
+        <div>
+          <h3>Pedidos Automatizados</h3>
+          <p>Se acabaron los audios, las fotos borrosas y las listas escritas a mano. Tus clientes arman su carrito y a ti te llega un pedido perfecto y estructurado al WhatsApp.</p>
+        </div>
       </div>
+
+      <!-- BENEFICIO 3 -->
+      <div class="card-beneficio reveal">
+        <div class="icono-beneficio">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+        </div>
+        <div>
+          <h3>Ventas 24/7</h3>
+          <p>Tu negocio nunca duerme. A cualquier hora de la madrugada, un cliente puede ver tu menú, tus productos y realizar un pedido sin que tú tengas que estar despierto.</p>
+        </div>
+      </div>
+
+      <!-- BENEFICIO 4 -->
+      <div class="card-beneficio reveal">
+        <div class="icono-beneficio">
+          <svg viewBox="0 0 24 24">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+        <div>
+          <h3>Todo Centralizado</h3>
+          <p>Olvídate de los Linktrees o PDFs pesados. Tu menú, precios, ubicaciones y métodos de pago viven en un solo lugar rápido, bonito y fácil de usar.</p>
+        </div>
+      </div>
+
     </div>
-  </footer>
+  </div>
+</section>
 
-  <script>
-    // Animaciones al hacer Scroll
-    const revealElements = document.querySelectorAll('.reveal');
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if(entry.isIntersecting) {
-          entry.target.classList.add('active');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { root: null, rootMargin: '0px', threshold: 0.15 });
+<!-- CONTACTO / FOOTER -->
+<footer class="contacto">
+  <div class="contenedor reveal">
 
-    revealElements.forEach(el => revealObserver.observe(el));
-  </script>
+    <h2>¿Trabajamos juntos?</h2>
+    <p>Si tienes un negocio y quieres llevar tu presencia digital al siguiente nivel, hablemos.</p>
+
+    <div class="footer-social">
+      <a href="https://wa.me/584129219389"
+         target="_blank"
+         rel="noopener noreferrer"
+         aria-label="WhatsApp">
+
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="footer-copy">
+      © 2026 Ojeda Web Studio. Diseño y Desarrollo Web.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  // Animaciones al hacer Scroll
+  const revealElements = document.querySelectorAll('.reveal');
+
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting) {
+        entry.target.classList.add('active');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, {
+    root: null,
+    rootMargin: '0px',
+    threshold: 0.15
+  });
+
+  revealElements.forEach(el => revealObserver.observe(el));
+</script>
 
 </body>
 </html>
+
 
 
 
